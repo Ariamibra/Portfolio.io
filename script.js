@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     root.dataset.theme = t;
     try { localStorage.setItem('aryam-theme', t); } catch (_) {}
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', t === 'dark' ? '#082C35' : '#F7F4D5');
+    if (meta) meta.setAttribute('content', t === 'dark' ? '#082C35' : '#FBF8F2');
     themeToggle?.setAttribute('aria-pressed', String(t === 'dark'));
   };
   setTheme(root.dataset.theme === 'dark' ? 'dark' : 'light');
@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
   setMenu(false);
 
   // ---------- Current section in the nav ----------
-  const groups = { about: 'about', capabilities: 'capabilities', work: 'work', graduation: 'work', wejhatna: 'work', idrm: 'work', progression: 'work', recommendations: 'recommendations', certificates: 'certificates', contact: 'contact' };
+  const groups = { about: 'about', capabilities: 'capabilities', work: 'work', graduation: 'work', wejhatna: 'work', idrm: 'work', uqda: 'work', recommendations: 'recommendations', certificates: 'certificates', contact: 'contact' };
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver(entries => {
       entries.forEach(en => {
