@@ -62,8 +62,6 @@ const SITE_LINKS = {
     google: "https://www.coursera.org/account/accomplishments/specialization/AUT28Z1HYYQQ",
     satr: "https://assets.safcsp.cloud/public/certificates/7463173c-6bb8-4951-8a23-67a463fabf04/1765196995_f1340f32-9179-4790-86a1-e618487cb7dc.png",
     ibm: "https://www.credly.com/badges/10d82d82-a194-4daf-9b61-92ff0c63b074/linked_in_profile",
-    sdaiaPrinciples: "https://learn.samai.futurex.sa/mod/customcert/verify_certificate.php?code=AOaf66H5aE&qrcode=1",
-    sdaiaAdvanced: "https://learn.samai.futurex.sa/mod/customcert/view.php?id=567&downloadown=1"
   },
 
   // ---- Contact form (Formspree) ----
